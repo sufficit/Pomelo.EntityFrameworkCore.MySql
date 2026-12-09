@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage;
 using Xunit;
 
-namespace Microting.EntityFrameworkCore.MySql.Migrations
+namespace Pomelo.EntityFrameworkCore.MySql.Migrations
 {
     public sealed class MySqlBooleanStoreTypeAliasTest
         : TestWithFixture<MySqlBooleanStoreTypeAliasTest.MySqlBooleanStoreTypeAliasFixture>
