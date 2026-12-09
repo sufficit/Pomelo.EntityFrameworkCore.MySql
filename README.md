@@ -1,4 +1,11 @@
-# Pomelo.EntityFrameworkCore.MySql
+# Pomelo.EntityFrameworkCore.MySql — Sufficit fork
+
+> **Status of the base project (synced 2026-12-09).** PomeloFoundation now states that Pomelo supports EF Core 9.0 and
+> earlier, and recommends [Microting.EntityFrameworkCore.MySql](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql)
+> for EF Core 10 and later (upstream `25a2d456`). This fork keeps its own EF Core 10 provider, published as
+> `Pomelo.EntityFrameworkCore.MySql` 10.0.0 to the `sufficit` GitHub Packages feed (`publish-github-packages.yml`), plus the
+> 3.2.x compatibility line. See `FORK-ANALYSIS.md` and `PROGRESS-LOG.md`.
+
 
 [![Build status](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml)
 [![Stable release feed for official builds](https://img.shields.io/nuget/v/Pomelo.EntityFrameworkCore.MySql.svg?style=flat-square&label=Stable)](https://www.nuget.org/packages/Pomelo.EntityFrameworkCore.MySql/) [![Prerelease feed for official builds](https://img.shields.io/nuget/vpre/Pomelo.EntityFrameworkCore.MySql.svg?style=flat-square&label=Prerelease)](https://www.nuget.org/packages/Pomelo.EntityFrameworkCore.MySql/)
